@@ -1,0 +1,9 @@
+pedido;fornecedor;valor;data
+P-101;Papelaria Exemplo;1.250,00;05/03/2026
+P-102;Ferragens Modelo;890,50;06/03/2026
+P-103;Limpeza Fictícia;310,00;06/03/2026
+P-103;Limpeza Fictícia;310,00;09/03/2026
+P-104;Papelaria Exemplo;95,92;07/03/2026
+P-106;Parafusos Inventados;228,00;09/03/2026
+P-107;Limpeza Fictícia;1.115,40;10/03/2026
+P-900;Papelaria Exemplo;175,00;11/03/2026
